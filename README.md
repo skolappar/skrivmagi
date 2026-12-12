@@ -1,14 +1,25 @@
 # Skrivmagi
 
-Skrivmagi låter elever i åk 1–6 skriva en egen saga i tre delar: inledning, huvuddel och
-avslutning. Eleven väljer kort med karaktär, plats, tid, känsla och problem, och Skrivaren
-hjälper till att formulera texten. Eleven bestämmer alltid och kan ändra allt.
-
-**Spela:** https://skrivverkstan.skolappar.org · En del av [Skolappar](https://www.skolappar.org) – pedagogiska appar av föräldrar · öppen källkod (MIT)
+Skriv magiska sagor! Välj kort med karaktär, plats, tid, känsla och problem – Skrivaren hjälper dig att bygga meningarna i inledning, huvuddel och avslutning. Lyssna på sagan med en svensk röst, få tips och spara den på enheten. Gratis, utan konto och utan nät.
 
 ![Skrivmagi](public/kort.png)
 
-Körs fristående, utan AI-tjänst och utan databas.
+**Spela:** https://skrivmagi.skolappar.org · **På Skolappar:** [skolappar.org/app/skrivmagi](https://www.skolappar.org/app/skrivmagi) · öppen källkod (MIT)
+
+## Om appen
+
+De som använder appen blir snabbt mycket bätte på och förstå hur man skriver inspirerande historior och sagor, ett bättre innehåll som engagerar med tydlig inledning, huvuddel och avslut.
+
+## Läroplanen
+
+Skrivmagi följer Lgr22 och tränar det här centrala innehållet:
+
+- **Svenska, åk 1–3 – Läsa och skriva:** Gemensamt och enskilt skrivande. Strategier för att skriva ord, meningar och olika typer av texter med anpassning till deras uppbyggnad och språkliga drag. Skapande av texter där ord och bild samspelar, såväl med som utan digitala verktyg. (SV.1-3.1.3)
+- **Svenska, åk 1–3 – Texter:** Berättande texters budskap, uppbyggnad och innehåll. Hur en berättande text kan organiseras med inledning, händelseförlopp och avslutning samt personbeskrivningar. (SV.1-3.3.2)
+
+## Om Skolappar
+
+Skrivmagi är en av apparna på [Skolappar](https://www.skolappar.org) – enkla pedagogiska appar som föräldrar bygger för att göra lärande tillgängligt för alla barn. Apparna följer svensk läroplan (Lgr22), är gratis att använda och är öppen källkod. Skrivmagi körs på [Shipholm](https://shipholm.com), som driftar appar på servrar i EU.
 
 ## Vad du kan göra
 
@@ -74,35 +85,12 @@ src/
 deploy/nginx.conf       nginx-konfiguration för containern
 ```
 
+## Bygg en egen app
+
+Koppla din AI-agent (Claude, ChatGPT, Cursor med flera) till `https://www.skolappar.org/mcp`. Agenten får byggguiden, färdiga startmallar, maskoten Kotten och kontrollerna, och den skickar in den färdiga appen för granskning.
+
+Appen kan publiceras var som helst med en publik https-adress. [Shipholm](https://shipholm.com) är gjort för det: agenten publicerar i ett steg, varje push till `main` blir en ny version och appen körs i Europa.
+
 ## Licens
 
-MIT – se [LICENSE](LICENSE).
-
-## Play it
-
-**https://skrivmagi.skolappar.org/** – free, no account, works on a tablet, a phone and a computer.
-In the catalogue: https://www.skolappar.org/app/7813361a-aaf2-4816-9d0d-7ded66f54a1f
-
-> Skriv magiska sagor! Välj kort med karaktär, plats, tid, känsla och problem – Skrivaren hjälper dig att bygga meningarna i inledning, huvuddel och avslutning. Lyssna på sagan med en svensk röst, få tips och spara den på enheten. Gratis, utan konto och utan nät.
-
-## About Skolappar
-
-[Skolappar](https://www.skolappar.org) (formerly skolappar.com) is a free catalogue of learning apps for
-children, made by parents who build apps for their own children with their AI agents. The apps are open
-source: free to play, free to share and free to build on.
-
-## Build your own
-
-Connect your AI agent (Claude, ChatGPT, Hermes, Cursor …) to **`https://www.skolappar.org/mcp`**. It gets the
-build guide, ready-made starters, Kotten the mascot and the checks, and it submits the finished app for review.
-
-Publish the app wherever you like:
-
-- **[Shipholm](https://shipholm.com)** is made for it – your agent publishes in one step, a push to `main` is
-  the deploy, it runs in Europe and small apps are free. It also gives the app recorded Swedish voices,
-  pictures in Skolappar's style and AI of its own.
-- **Vercel, Netlify** or any other web host works just as well – Skolappar only needs a public https address.
-
-## License
-
-MIT – free to use, share and change. See [LICENSE](LICENSE).
+Koden är öppen källkod under MIT-licensen – se [LICENSE](LICENSE).
