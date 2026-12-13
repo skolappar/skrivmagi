@@ -33,7 +33,7 @@ function somNamn(karaktar?: string): string {
   if (!karaktar) return 'huvudpersonen';
   const m = karaktar.match(/som heter ([A-ZÅÄÖ][\wåäöé]*)/);
   if (m) return m[1];
-  return 'huvudpersonen';
+  return somVarelse(karaktar);
 }
 
 /** "en liten kanin som heter Lova" -> "kaninen" */
@@ -49,9 +49,15 @@ function somVarelse(karaktar?: string): string {
   if (/bagare/.test(karaktar)) return 'bagaren';
   if (/fiskare/.test(karaktar)) return 'fiskaren';
   if (/rymdfarare/.test(karaktar)) return 'rymdfararen';
+  if (/fågelskådare/.test(karaktar)) return 'fågelskådaren';
   if (/fågel/.test(karaktar)) return 'fågeln';
   if (/spöke/.test(karaktar)) return 'spöket';
   if (/sjöjungfru/.test(karaktar)) return 'sjöjungfrun';
+  if (/trollkarl/.test(karaktar)) return 'trollkarlen';
+  if (/sjöman/.test(karaktar)) return 'sjömannen';
+  if (/uppfinnare/.test(karaktar)) return 'uppfinnaren';
+  if (/bibliotekarie/.test(karaktar)) return 'bibliotekarien';
+  if (/gubbe/.test(karaktar)) return 'gubben';
   return 'huvudpersonen';
 }
 
@@ -84,9 +90,9 @@ export function skriv(
     const oppning = valj(
       [
         `Det var ${tid} ${plats}.`,
-        `${kapital(tid)} satt ${plats} och tittade ut över allt som rörde sig.`,
+        `${kapital(tid)} ${plats} var allt lugnt och stilla.`,
         `Ingen hade trott att ${tid} ${plats} skulle bli något särskilt.`,
-        `${kapital(tid)} var allt som fanns, och ${plats} var allt som syntes.`,
+        `Allt började ${tid} ${plats}.`,
       ],
       r,
     );
@@ -124,7 +130,7 @@ export function skriv(
     const forsok = valj(
       [
         `${kapital(namn)} försökte först det enklaste sättet, men det räckte inte. Sedan försökte ${varelse} på ett helt annat sätt – och den här gången hände något.`,
-        `Ingen av de vanliga lösningarna fungerade. ${kapital(namn)} fick hitta på något eget, och det var då idéen kom.`,
+        `Ingen av de vanliga lösningarna fungerade. ${kapital(namn)} fick hitta på något eget, och det var då idén kom.`,
         `${kapital(namn)} frågade alla ${varelse} mötte, men ingen visste riktigt. Till slut var det en liten detalj som gav svaret.`,
         `${kapital(namn)} letade och letade. Det tog tid, och flera gånger ville ${varelse} ge upp. Men så såg ${varelse} något som glimmade.`,
       ],
@@ -142,7 +148,7 @@ export function skriv(
     const kanslaRad = valj(
       [
         `${kapital(namn)} kände sig ${kansla} igen, men nu på ett annat sätt än förut.`,
-        `Det var ${kansla} som drev ${varelse} vidare.`,
+        `Fortfarande ${kansla} gick ${varelse} vidare.`,
         `Fast ${varelse} var ${kansla} gick det ändå att fortsätta, ett steg i taget.`,
       ],
       r,

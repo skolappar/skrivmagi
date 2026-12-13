@@ -175,13 +175,13 @@ export default function Skapa() {
           <Input
             value={saga.title}
             onChange={e => setSaga(prev => ({ ...prev, title: e.target.value }))}
-            className="h-9 max-w-xs border-0 bg-transparent px-2 text-base font-semibold shadow-none focus-visible:ring-0"
+            className="h-9 min-w-0 max-w-xs border-0 bg-transparent px-2 text-base font-semibold shadow-none focus-visible:ring-0"
             aria-label="Sagans titel"
           />
           <Badge variant="secondary" className="ml-auto hidden sm:inline-flex">
             {LAGE_NAMN[saga.lage]}
           </Badge>
-          <span className="flex items-center gap-1 text-xs text-muted-foreground">
+          <span className="flex shrink-0 items-center gap-1 whitespace-nowrap text-xs text-muted-foreground">
             {sparat ? <Check className="h-3.5 w-3.5" /> : <Loader2 className="h-3.5 w-3.5 animate-spin" />}
             {sparat ? 'Sparat' : 'Sparar'}
           </span>

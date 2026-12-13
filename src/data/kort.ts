@@ -15,7 +15,7 @@ export const KATEGORIER: { key: Kategori; namn: string; fraga: string; ikon: str
   { key: 'karaktar', namn: 'Karaktär', fraga: 'Vem handlar sagan om?', ikon: '🧒' },
   { key: 'plats', namn: 'Plats', fraga: 'Var händer allt?', ikon: '🏕️' },
   { key: 'tid', namn: 'Tid', fraga: 'När är vi där?', ikon: '🌤️' },
-  { key: 'kansla', namn: 'Känsla', fraga: 'Hur kännsdet?', ikon: '💛' },
+  { key: 'kansla', namn: 'Känsla', fraga: 'Hur känns det?', ikon: '💛' },
   { key: 'problem', namn: 'Problem', fraga: 'Vad är det som krånglar?', ikon: '❓' },
 ];
 
@@ -110,7 +110,7 @@ export const KORT: Kort[] = [
   { id: 'r13', kategori: 'problem', text: 'en vän säger att hen flyttar', niva: 2, motiv: '📦' },
   { id: 'r14', kategori: 'problem', text: 'det finns två kartor och bara en stämmer', niva: 2, motiv: '🗺️' },
   { id: 'r15', kategori: 'problem', text: 'en hemlighet vill ut', niva: 2, motiv: '🤐' },
-  { id: 'r16', kategori: 'problem', text: 'Djuren i skogen har slutat låta', niva: 2, motiv: '🦌' },
+  { id: 'r16', kategori: 'problem', text: 'djuren i skogen har slutat låta', niva: 2, motiv: '🦌' },
 
   // ----------- nivå 3 -----------
   { id: 'k17', kategori: 'karaktar', text: 'en flicka som minns saker som inte hänt', niva: 3, motiv: '🪞' },
